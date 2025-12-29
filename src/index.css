@@ -1,0 +1,120 @@
+@import "tailwindcss";
+
+/* React JSONSchema Form 自定义样式 */
+.rjsf {
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.rjsf fieldset {
+  border: 1px solid #e5e7eb;
+  border-radius: 0.5rem;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  background-color: #f9fafb;
+}
+
+.rjsf legend {
+  font-weight: 600;
+  color: #1f2937;
+  padding: 0 0.5rem;
+  font-size: 0.875rem;
+}
+
+.rjsf .form-group {
+  margin-bottom: 1rem;
+}
+
+.rjsf label {
+  display: block;
+  font-weight: 500;
+  color: #374151;
+  margin-bottom: 0.25rem;
+  font-size: 0.875rem;
+}
+
+.rjsf input[type='text'],
+.rjsf input[type='number'],
+.rjsf input[type='email'],
+.rjsf input[type='url'],
+.rjsf input[type='date'],
+.rjsf textarea,
+.rjsf select {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.375rem;
+  font-size: 0.875rem;
+  transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+
+.rjsf input:focus,
+.rjsf textarea:focus,
+.rjsf select:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.rjsf input[type='checkbox'] {
+  width: 1rem;
+  height: 1rem;
+  border-radius: 0.25rem;
+  border: 1px solid #d1d5db;
+  cursor: pointer;
+}
+
+.rjsf .help-block {
+  display: block;
+  margin-top: 0.25rem;
+  font-size: 0.75rem;
+  color: #6b7280;
+}
+
+.rjsf .errors {
+  color: #dc2626;
+  font-size: 0.75rem;
+  margin-top: 0.25rem;
+}
+
+.rjsf .error-detail {
+  background-color: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 0.375rem;
+  padding: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.rjsf .btn-primary {
+  background-color: #3b82f6;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 0.375rem;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.15s ease-in-out;
+}
+
+.rjsf .btn-primary:hover {
+  background-color: #2563eb;
+}
+
+.rjsf .array-item {
+  background-color: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.5rem;
+  padding: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.rjsf .array-item-toolbar {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.rjsf .btn-group {
+  display: flex;
+  gap: 0.5rem;
+}
